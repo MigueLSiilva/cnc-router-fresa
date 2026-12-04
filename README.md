@@ -29,14 +29,8 @@ Para resolver este problema, estamos montando uma fresa CNC do zero para fabrica
 - Firmware / controle: C
 - Scripts de apoio (G-code, calibração): Python
 
-## 📁 Estrutura
-- `docs/imagens/`: fotos e vídeos da montagem
-- `firmware/`: código do controlador
-- `cad/`: desenhos e modelos 3D
-- `pecas-fabricadas/`: peças já produzidas pela fresa
-
 ## ✅ Próximos passos
-- [ ] Concluir montagem mecânica
-- [ ] Ligar e configurar eletrônica e drivers
+- [X ] Concluir montagem mecânica
+- [X ] Ligar e configurar eletrônica e drivers
 - [ ] Calibrar eixos
 - [ ] Fabricar a primeira peça do robô agrícola
