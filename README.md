@@ -12,8 +12,8 @@ Para resolver este problema, estamos montando uma fresa CNC do zero para fabrica
 - **Fase 1 – Início da montagem** 
    Recebemos esta Fresa CNC parcialmente montada
 
-  ![Início da montagem da fresa CNC](FresaCNCinicio.jpeg)
-  ![Estrutura da fresa CNC, outra vista](FresaCNCinicio2.jpeg)
+  ![Início da montagem da fresa CNC](docs/imagens/FresaCNCinicio.jpeg)
+  ![Estrutura da fresa CNC, outra vista](docs/imagens/FresaCNCinicio2.jpeg)
 
 - **Fase 2 – [descreva]** 
   ![Fase 2](docs/imagens/02-nome-da-fase.jpg)
