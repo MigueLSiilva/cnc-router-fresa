@@ -10,7 +10,11 @@ Um dos desafios de montar um robô agrícola do zero foi o custo de fabricação
 Para resolver este problema, estamos montando uma fresa CNC do zero para fabricar os componentes estruturais. Com esta fresa pronta, o custo de fabricação do robô agrícola e de outros projetos futuros será bem menor.
 ## 📅 Linha do tempo
 - **Fase 1 – Início da montagem** 
-  ![Fase 1](docs/imagens/01-inicio-montagem.jpg)
+   Recebemos esta Fresa CNC parcialmente montada
+
+  ![Início da montagem da fresa CNC](FresaCNCinicio.jpeg)
+  ![Estrutura da fresa CNC, outra vista](FresaCNCinicio2.jpeg)
+
 - **Fase 2 – [descreva]** 
   ![Fase 2](docs/imagens/02-nome-da-fase.jpg)
 - **Fase 3 – Calibração e primeiros cortes** (a fazer)
