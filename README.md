@@ -21,7 +21,9 @@ Para resolver este problema, estamos montando uma fresa CNC do zero para fabrica
   ![Instalação do motor do eixo Y](docs/imagens/MotorEixoYFResaCNC.jpeg)
   ![Motor da fresa / spindle](docs/imagens/MotorEixoZparaAfresa.jpeg)
   [Ver vídeo do eixo Y em movimento](docs/imagens/FresaCNCeixoYcomeçandoAviver.mp4)
-- **Fase 3 – Calibração e primeiros cortes** (a fazer)
+- **Fase 3 – Calibração e primeiros cortes**
+- Pausado por conta das ferias de final de ano.
+- Mas assim que voltar, os testes inciais serão na madeira e depois em peça metálica.
 
 ## 🧰 Tecnologias
 - Firmware / controle: C
