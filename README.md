@@ -17,7 +17,10 @@ Para resolver este problema, estamos montando uma fresa CNC do zero para fabrica
 
 - **Fase 2 – Montagem dos Componentes**
 - Seguimos na montagem da fresa CNC: já instalamos o Arduino para controlar os eixos X, Y e Z, montamos a parte mecânica do eixo Y, recebemos o motor da fresa   (spindle) e já colocamos o eixo Y em movimento nos primeiros testes
- (docs/imagens/ArduinoControllerFresaCNC.jpg)
+ ![Instalação do Arduino para os eixos X, Y e Z](docs/imagens/ArduinoControllerFresaCNC.jpeg)
+  ![Instalação do motor do eixo Y](docs/imagens/MotorEixoYFResaCNC.jpeg)
+  ![Motor da fresa / spindle](docs/imagens/MotorEixoZparaAfresa.jpeg)
+  [Ver vídeo do eixo Y em movimento](docs/imagens/FresaCNCeixoYcomeçandoAviver.mp4)
 - **Fase 3 – Calibração e primeiros cortes** (a fazer)
 
 ## 🧰 Tecnologias
