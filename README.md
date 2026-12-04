@@ -6,8 +6,8 @@ Montagem de uma fresa CNC para fabricar as peças estruturais do [Robô Agrícol
 **Contexto:** Projeto de extensão, Ciência da Computação, UFMT
 
 ## 🎯 Objetivo
-Ter uma máquina própria para produzir peças sob medida (suportes, placas, fixações) para os projetos de robótica do grupo.
-
+Um dos desafios de montar um robô agrícola do zero foi o custo de fabricação e de mão de obra para produzir os componentes metálicos do robô. Isso reduz o orçamento para comprar os equipamentos que serão acoplados, como por exemplo: câmeras, LEDs UV, etc.
+Para resolver este problema, estamos montando uma fresa CNC do zero para fabricar os componentes estruturais. Com esta fresa pronta, o custo de fabricação do robô agrícola e de outros projetos futuros será bem menor.
 ## 📅 Linha do tempo
 - **Fase 1 – Início da montagem** 
   ![Fase 1](docs/imagens/01-inicio-montagem.jpg)
